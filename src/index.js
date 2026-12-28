@@ -4,8 +4,13 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+
+// Create a root. by finds <div id="root"></div> in public/index.html and renders the App component inside it.
+
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
+
+//enables extra devlopment checking & debug. It does not affect the production build.
   <React.StrictMode>
     <App />
   </React.StrictMode>
