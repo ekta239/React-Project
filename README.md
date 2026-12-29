@@ -1,3 +1,48 @@
+# MovieDux 🎬
+
+MovieDux is a React-based movie application built to practice frontend development.
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML
+- CSS
+
+## Features
+
+- Movie browsing interface
+- Movie information display
+- Reusable React components
+
+## Project Structure
+
+- `src/` - React source code
+- `src/components/` - React components
+- `public/` - Images and movie data
+
+## Installation
+
+1. Clone the repository:
+
+   git clone https://github.com/ekta239/React-Project.git
+
+2. Navigate to the project folder:
+
+   cd React-Project
+
+3. Install dependencies:
+
+   npm install
+
+4. Start the application:
+
+   npm start
+
+## Author
+
+Ekta Verma
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
